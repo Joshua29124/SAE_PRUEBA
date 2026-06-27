@@ -1,0 +1,521 @@
+{
+  "metadata": {
+    "course": "Investigación aplicada a medios creativos",
+    "module": "Módulo 1. Contexto creativo e investigación académica",
+    "theme": "Tema 1. Mercado, espectadores e investigación académica en industrias creativas",
+    "objective": "Al finalizar el tema, el participante será capaz de analizar el mercado creativo, los perfiles de espectadores y los criterios para localizar, evaluar, citar y organizar fuentes académicas, para fundamentar decisiones de investigación aplicada en proyectos de medios creativos.",
+    "institution": "SAE México",
+    "version": "v1.0 · Propuesta SCORM",
+    "format": "SCORM 1.2",
+    "generated_at": "2026-06-26T23:14:43",
+    "notes": "Prototipo funcional basado en curación instruccional, mapa de escenas, guion multimedia, brief de diseño y lista de assets."
+  },
+  "brand": {
+    "primary_bg": "#000000",
+    "text": "#FFFFFF",
+    "cyan": "#00B5E2",
+    "blue": "#347DBD",
+    "yellow": "#F7B731",
+    "orange": "#F05A28",
+    "red": "#E94B5B",
+    "surface": "#101318",
+    "surface_alt": "#171B22"
+  },
+  "settings": {
+    "navigation": "sequential_with_side_index",
+    "completion": "complete_on_final_button",
+    "lms_return_url": "",
+    "scorm_version": "1.2",
+    "force_interaction_completion": true
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "id": "scene_01_bienvenida",
+      "type": "Portada animada",
+      "component": "cover_screen",
+      "title": "Antes de crear, investiga",
+      "intention": "Presentar el tema y conectar al participante con la idea central del recorrido: toda propuesta creativa necesita comprender a quién se dirige y en qué contexto será consumida.",
+      "text": "Cuando tienes una idea para un proyecto creativo, es normal pensar primero en la historia, el estilo visual o la mecánica. Pero antes de avanzar, necesitas responder una pregunta clave: ¿para quién estás creando y en qué contexto se consumirá tu proyecto?",
+      "instruction": "Selecciona “Comenzar” para iniciar tu recorrido.",
+      "visual": "Portada con logotipo SAE sobre fondo negro, acentos circulares y collage abstracto de medios creativos: video, audio, videojuegos, redes sociales e interacción digital.",
+      "placeholder": "assets/img/t01_escena_01_portada.webp",
+      "interaction": "Botón “Comenzar”.",
+      "button": "Comenzar",
+      "feedback": "No aplica.",
+      "progress": "Al seleccionar “Comenzar”, avanzar a la escena 2.",
+      "animation": "Entrada suave del logotipo, aparición progresiva del título y pulso breve en el botón de inicio.",
+      "design": "Usar fondo negro, alto contraste y acento cian. Los colores secundarios deben aparecer como detalles, no como fondos dominantes.",
+      "dev": "Esta escena inicia el tema, no requiere interacción compleja ni bloqueo adicional.",
+      "cards": [],
+      "original_component": "cover_screen"
+    },
+    {
+      "n": 2,
+      "id": "scene_02_objetivo",
+      "type": "Objetivo interactivo",
+      "component": "objective_interactive",
+      "title": "Lo que lograrás en este tema",
+      "intention": "Orientar al participante sobre los logros del tema antes de iniciar el desarrollo conceptual.",
+      "text": "En este tema aprenderás a conectar tu idea creativa con mercado, audiencia, diseño y fuentes confiables para tomar decisiones fundamentadas.",
+      "instruction": "Abre las tres tarjetas para conocer los logros del tema.",
+      "visual": "Icono de objetivo/ruta con tres tarjetas: Analiza, Comprende, Fundamenta.",
+      "placeholder": "assets/icons/t01_objetivo_*.svg",
+      "interaction": "Tres tarjetas desplegables con microdescripción por logro.",
+      "button": "Siguiente",
+      "feedback": "No aplica como respuesta; el avance se habilita al revisar las tres tarjetas.",
+      "progress": "Bloquear avance hasta abrir las tres tarjetas del objetivo.",
+      "animation": "Aparición escalonada de tarjetas y resaltado de palabras clave en cian.",
+      "design": "Presentar los objetivos como logros breves; evitar redacción extensa de tipo institucional.",
+      "dev": "Registrar interacción completada al abrir las tres tarjetas.",
+      "cards": [
+        {
+          "title": "Analiza el contexto",
+          "body": "reconoce mercado, plataformas, tendencias y formas de consumo."
+        },
+        {
+          "title": "Comprende a tu audiencia",
+          "body": "identifica hábitos, preferencias, interacción y contexto del usuario."
+        },
+        {
+          "title": "Fundamenta tu investigación",
+          "body": "localiza, evalúa, cita y organiza fuentes académicas."
+        }
+      ],
+      "original_component": "objective_interactive"
+    },
+    {
+      "n": 3,
+      "id": "scene_03_pregunta_detonadora",
+      "type": "Escenario inicial / pregunta detonadora",
+      "component": "decision_reflection",
+      "title": "¿Para quién estás creando?",
+      "intention": "Activar conocimientos previos y conectar el contenido con un proyecto creativo propio o hipotético.",
+      "text": "Imagina que vas a desarrollar una serie web, un videojuego o una experiencia interactiva. Antes de producir, necesitas tomar decisiones sobre audiencia, plataforma, estética, referencias y fuentes.",
+      "instruction": "Selecciona una opción para descubrir cómo se conecta con el proceso de investigación.",
+      "visual": "Estudiante frente a moodboard, guion, interfaz o línea de tiempo de producción.",
+      "placeholder": "assets/img/t01_pregunta_detonadora.webp",
+      "interaction": "Selección de opción con retroalimentación breve. No se plantea como examen: cada opción abre una reflexión.",
+      "button": "Explorar / Siguiente",
+      "feedback": "La retroalimentación debe explicar que las decisiones creativas, técnicas y de investigación se conectan entre sí. La opción B y D deben reforzarse como decisiones clave para iniciar con fundamento.",
+      "progress": "Permitir avance después de seleccionar una opción y revisar la retroalimentación.",
+      "animation": "Tarjetas con hover o foco; retroalimentación en modal breve.",
+      "design": "Presentar como situación creativa cercana, no como evaluación formal.",
+      "dev": "Usar componente de escenario con opciones; registrar escena completada al abrir feedback.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definir primero la estética y comenzar producción."
+        },
+        {
+          "key": "B",
+          "text": "Identificar audiencia, plataforma y contexto de consumo."
+        },
+        {
+          "key": "C",
+          "text": "Buscar referencias visuales sin revisar su origen."
+        },
+        {
+          "key": "D",
+          "text": "Documentar decisiones con investigación y fuentes confiables."
+        }
+      ],
+      "correct": "B",
+      "original_component": "scenario_prompt"
+    },
+    {
+      "n": 4,
+      "id": "scene_04_mercado_creativo",
+      "type": "Mapa conceptual interactivo",
+      "component": "interactive_nodes",
+      "title": "Mercado creativo: más que ventas",
+      "intention": "Explicar que el mercado creativo es un ecosistema cultural, tecnológico y social, no solo una variable comercial.",
+      "text": "El mercado creativo es el espacio donde convergen contenidos, audiencias, plataformas, tendencias y formas de consumo. Analizarlo te permite entender dónde puede insertarse tu proyecto.",
+      "instruction": "Explora cada nodo para comprender cómo se compone el mercado creativo.",
+      "visual": "Mapa radial con cinco nodos conectados al centro “Mercado creativo”.",
+      "placeholder": "assets/icons/t01_mercado_ecosistema.svg",
+      "interaction": "Nodos clicables con ejemplo breve por cada elemento.",
+      "button": "Siguiente",
+      "feedback": "Refuerzo al completar: “Estudiar el mercado no limita tu creatividad; te ayuda a ubicarla en un contexto real”.",
+      "progress": "Bloquear avance hasta explorar los cinco nodos.",
+      "animation": "Aparición radial de nodos y línea activa al seleccionar cada uno.",
+      "design": "Usar cian para nodo activo y acentos secundarios para categorizar; evitar apariencia de diagrama corporativo.",
+      "dev": "Usar estado “visitado” por nodo y habilitar siguiente al completar todos.",
+      "cards": [
+        {
+          "title": "Contenidos",
+          "body": "géneros, formatos, estilos y narrativas que circulan."
+        },
+        {
+          "title": "Audiencias",
+          "body": "personas que consumen, interpretan y participan."
+        },
+        {
+          "title": "Plataformas",
+          "body": "espacios de distribución y visibilidad."
+        },
+        {
+          "title": "Tendencias",
+          "body": "cambios en hábitos, formatos y lenguajes."
+        },
+        {
+          "title": "Modelos de monetización",
+          "body": "suscripción, publicidad, contenido gratuito o venta directa."
+        }
+      ],
+      "original_component": "ecosystem_map"
+    },
+    {
+      "n": 5,
+      "id": "scene_05_espectador_activo",
+      "type": "Tarjetas explorables",
+      "component": "info_cards",
+      "title": "El espectador como usuario activo",
+      "intention": "Mostrar que la audiencia interpreta, comparte, modifica y participa en la circulación del contenido.",
+      "text": "El espectador contemporáneo no solo consume contenido: lo interpreta, lo comparte, lo comenta, lo modifica y participa activamente en su circulación.",
+      "instruction": "Selecciona cada tarjeta y piensa cómo ese nivel de análisis podría afectar tu proyecto.",
+      "visual": "Cuatro tarjetas con iconos: reloj, gusto/estrella, comunidad/interacción y contexto/dispositivo.",
+      "placeholder": "assets/icons/t01_espectador_*.svg",
+      "interaction": "Clic sobre tarjeta para revelar una pregunta aplicable al proyecto del participante.",
+      "button": "Siguiente",
+      "feedback": "Refuerzo al completar: “Conocer al espectador te ayuda a diseñar experiencias más relevantes”.",
+      "progress": "Bloquear avance hasta revisar las cuatro tarjetas.",
+      "animation": "Flip card o reveal lateral con transición breve.",
+      "design": "Mantener tarjetas ligeras con máximo dos líneas por explicación.",
+      "dev": "Registrar tarjetas revisadas y mostrar refuerzo al completar.",
+      "cards": [
+        {
+          "title": "Hábitos de consumo",
+          "body": "tiempo, momentos, dispositivos y duración preferida."
+        },
+        {
+          "title": "Preferencias y gustos",
+          "body": "géneros, estética, formatos y experiencias que generan interés."
+        },
+        {
+          "title": "Comportamiento e interacción",
+          "body": "comparte, comenta, reseña, crea fan art, gameplays o remixes."
+        },
+        {
+          "title": "Contexto del usuario",
+          "body": "edad, entorno social, acceso a tecnología y cultura mediática."
+        }
+      ],
+      "original_component": "info_cards"
+    },
+    {
+      "n": 6,
+      "id": "scene_06_ecosistema_industria",
+      "type": "Mapa de nodos",
+      "component": "interactive_nodes",
+      "title": "Actores de la industria creativa",
+      "intention": "Ubicar a creadores, productores/gestores, distribuidores/plataformas y audiencias como actores interdependientes.",
+      "text": "Tu proyecto no existe de forma aislada. Forma parte de una red donde cada actor influye en la producción, circulación, visibilidad y recepción del contenido.",
+      "instruction": "Explora cada actor y observa cómo se relaciona con los demás.",
+      "visual": "Diagrama de nodos conectados con flechas de retroalimentación.",
+      "placeholder": "assets/icons/t01_industria_nodos.svg",
+      "interaction": "Nodos clicables con función de cada actor y ejemplo aplicado a un videojuego independiente o una serie digital.",
+      "button": "Siguiente",
+      "feedback": "Refuerzo al completar: “Pensar como creador también implica pensar como estratega”.",
+      "progress": "Bloquear avance hasta explorar los cuatro actores.",
+      "animation": "Conexiones que se iluminan al seleccionar cada nodo.",
+      "design": "Construir un ecosistema creativo y digital, no un organigrama rígido.",
+      "dev": "Usar componente de nodos; incluir estado activo y visitado.",
+      "cards": [
+        {
+          "title": "Creadores",
+          "body": "diseñan, producen contenido y toman decisiones informadas."
+        },
+        {
+          "title": "Productores y gestores",
+          "body": "coordinan recursos, tiempos, equipos y viabilidad."
+        },
+        {
+          "title": "Distribuidores y plataformas",
+          "body": "conectan contenido con audiencias y condicionan visibilidad."
+        },
+        {
+          "title": "Audiencias",
+          "body": "consumen, interpretan, comparten, validan o rechazan propuestas."
+        }
+      ],
+      "original_component": "interactive_nodes"
+    },
+    {
+      "n": 7,
+      "id": "scene_07_diseno_estetica",
+      "type": "Comparativo visual",
+      "component": "comparison_columns",
+      "title": "Diseño y estética: cada decisión comunica",
+      "intention": "Diferenciar diseño, estética, UX/UI y coherencia como decisiones estratégicas del proyecto creativo.",
+      "text": "El diseño no solo embellece: organiza la experiencia. La estética no es neutra: comunica referencias, emociones y códigos culturales.",
+      "instruction": "Revisa cada dimensión y reconoce qué comunica dentro de un proyecto creativo.",
+      "visual": "Cuatro columnas o tarjetas con iconografía para visual, sonoro, narrativo e interactivo.",
+      "placeholder": "assets/icons/t01_diseno_comparativo.svg",
+      "interaction": "Visualización comparativa con tarjetas. Puede incluir selección breve: ¿qué dimensión se relaciona con UX/UI?",
+      "button": "Siguiente",
+      "feedback": "Si se incluye selección: “La dimensión interactiva se relaciona directamente con UX/UI; sin embargo, todas influyen en la experiencia total”.",
+      "progress": "Permitir avance después de revisar las tarjetas; si se activa selección, bloquear hasta responder.",
+      "animation": "Entrada por columnas y aparición de frase central.",
+      "design": "Evitar saturación. Puede usarse fondo claro para lectura o fondo negro con cards blancas.",
+      "dev": "Usar comparison_columns; opción de selección breve configurable.",
+      "cards": [
+        {
+          "title": "Visual",
+          "body": "colores, tipografía, composición y estilo gráfico."
+        },
+        {
+          "title": "Sonoro",
+          "body": "música, efectos, ambiente y ritmo auditivo."
+        },
+        {
+          "title": "Narrativo",
+          "body": "tono, estructura, ritmo y punto de vista."
+        },
+        {
+          "title": "Interactivo",
+          "body": "navegación, botones, interfaz, feedback y experiencia de usuario."
+        }
+      ],
+      "original_component": "comparison_columns"
+    },
+    {
+      "n": 8,
+      "id": "scene_08_repositorios_fuentes",
+      "type": "Tarjetas comparativas",
+      "component": "info_cards",
+      "title": "Repositorios y fuentes académicas",
+      "intention": "Distinguir buscadores generales, repositorios académicos y bases de datos como espacios con distinto nivel de confiabilidad.",
+      "text": "Para fundamentar un proyecto creativo necesitas información confiable. Los buscadores generales ofrecen volumen; los repositorios y bases académicas ayudan a localizar conocimiento validado.",
+      "instruction": "Abre cada tarjeta y revisa cuándo conviene utilizarla.",
+      "visual": "Tres tarjetas tipo interfaz simulada: buscador, repositorio y base académica.",
+      "placeholder": "assets/icons/t01_repositorios_*.svg",
+      "interaction": "Tarjetas comparativas con ejemplo, ventaja y precaución por herramienta.",
+      "button": "Siguiente",
+      "feedback": "Refuerzo al completar: “No se trata de acumular información, sino de seleccionar la más relevante y confiable”.",
+      "progress": "Bloquear avance hasta revisar las tres tarjetas.",
+      "animation": "Cards que se expanden con microtransición.",
+      "design": "No usar logotipos reales si no hay autorización; representar interfaces genéricas.",
+      "dev": "Usar tarjetas con estado revisado y refuerzo al completar.",
+      "cards": [
+        {
+          "title": "Buscador general",
+          "body": "útil para explorar, pero no siempre filtra calidad."
+        },
+        {
+          "title": "Repositorio académico",
+          "body": "almacena producción científica y académica validada."
+        },
+        {
+          "title": "Base de datos académica",
+          "body": "permite búsquedas avanzadas por autor, año, tipo de documento o área."
+        }
+      ],
+      "original_component": "comparison_cards"
+    },
+    {
+      "n": 9,
+      "id": "scene_09_confiabilidad_fuentes",
+      "type": "Checklist interactivo",
+      "component": "checklist_reveal",
+      "title": "¿La fuente es confiable?",
+      "intention": "Aplicar criterios de autoría, actualización, rigor, objetividad y pertinencia para evaluar fuentes.",
+      "text": "Una fuente puede parecer útil, pero necesitas revisar quién la produce, cuándo se publicó, cómo argumenta y si realmente aporta a tu proyecto.",
+      "instruction": "Marca cada criterio para construir tu filtro de confiabilidad.",
+      "visual": "Ficha de evaluación con cinco criterios y medidor visual de confiabilidad.",
+      "placeholder": "assets/icons/t01_check_fuentes.svg",
+      "interaction": "Checklist de criterios con revelación de explicación breve por cada elemento.",
+      "button": "Siguiente",
+      "feedback": "Refuerzo final: “Una fuente confiable no solo afirma; también permite rastrear, contrastar y justificar la información”.",
+      "progress": "Bloquear avance hasta marcar los cinco criterios.",
+      "animation": "Check animado y barra de avance interna.",
+      "design": "Usar checklist en dos columnas en escritorio; en móvil, apilar elementos.",
+      "dev": "Usar checklist_reveal y registrar criterio revisado.",
+      "checklist": [
+        {
+          "title": "Autoría",
+          "body": "¿quién escribe y cuál es su experiencia?"
+        },
+        {
+          "title": "Actualización",
+          "body": "¿la información sigue vigente?"
+        },
+        {
+          "title": "Rigor académico",
+          "body": "¿presenta referencias, metodología o argumentos?"
+        },
+        {
+          "title": "Objetividad",
+          "body": "¿distingue datos de opiniones?"
+        },
+        {
+          "title": "Pertinencia",
+          "body": "¿aporta directamente a tu proyecto?"
+        }
+      ],
+      "original_component": "checklist_reveal"
+    },
+    {
+      "n": 10,
+      "id": "scene_10_busqueda_academica",
+      "type": "Ordenamiento / mini simulador",
+      "component": "sequence_order",
+      "title": "Construye una búsqueda académica",
+      "intention": "Practicar palabras clave, variaciones, operadores booleanos y filtros para mejorar la búsqueda académica.",
+      "text": "Buscar bien no significa obtener más resultados, sino encontrar los resultados correctos para tu proyecto creativo.",
+      "instruction": "Ordena los pasos para realizar una búsqueda académica eficiente.",
+      "visual": "Interfaz simulada de buscador académico con caja de búsqueda, filtros y chips de palabras clave.",
+      "placeholder": "assets/img/t01_busqueda_simulada.webp",
+      "interaction": "Ordenamiento de pasos con retroalimentación inmediata.",
+      "button": "Revisar orden / Siguiente",
+      "feedback": "Correcto: “Esta secuencia convierte la búsqueda en un proceso estratégico”.\nIncorrecto: “Revisa el orden: primero define qué necesitas, después construye términos y finalmente filtra y evalúa resultados”.",
+      "progress": "Bloquear avance hasta ordenar correctamente los pasos.",
+      "animation": "Movimiento suave de tarjetas al subir o bajar pasos; confirmación visual en cian.",
+      "design": "Simular un entorno académico sin usar marcas reales. Incluir ejemplo breve con videojuegos, UX o narrativa.",
+      "dev": "Usar sequence_order con orden correcto predefinido.",
+      "steps": [
+        {
+          "title": "Definir con claridad qué necesitas investigar.",
+          "body": ""
+        },
+        {
+          "title": "Identificar palabras clave y variantes en español e inglés.",
+          "body": ""
+        },
+        {
+          "title": "Combinar términos con operadores: AND, OR, NOT y comillas.",
+          "body": ""
+        },
+        {
+          "title": "Aplicar filtros por año, tipo de documento, idioma o área.",
+          "body": ""
+        },
+        {
+          "title": "Revisar resumen, introducción, conclusiones y referencias antes de elegir.",
+          "body": ""
+        }
+      ],
+      "original_component": "sequence_order"
+    },
+    {
+      "n": 11,
+      "id": "scene_11_fichas_citas",
+      "type": "Clasificación",
+      "component": "drag_classification",
+      "title": "Fichas, citas y referencias",
+      "intention": "Diferenciar herramientas de registro y uso ético de información: ficha, resumen, paráfrasis, cita textual, comentario y referencia.",
+      "text": "Organizar información evita perder ideas, mezclar autores o usar contenido sin reconocer su origen. Las fichas, citas y referencias te ayudan a construir una investigación clara y ética.",
+      "instruction": "Arrastra cada ejemplo a la categoría que corresponda.",
+      "visual": "Plantilla visual de ficha de trabajo y ejemplos breves de cita/referencia en estilo APA.",
+      "placeholder": "assets/img/t01_ficha_apa.webp",
+      "interaction": "Clasificación por arrastre o selección equivalente en accesibilidad.",
+      "button": "Revisar clasificación / Siguiente",
+      "feedback": "Correcto: “Distinguir estos elementos te ayuda a evitar plagio y a construir argumentos sólidos”.\nIncorrecto: “Revisa la función de cada elemento: no es lo mismo resumir, citar, comentar o registrar la referencia completa”.",
+      "progress": "Bloquear avance hasta clasificar correctamente los cinco elementos.",
+      "animation": "Tarjetas que encajan en contenedores con feedback inmediato.",
+      "design": "Mantener ejemplos muy breves para evitar saturación. Validar norma APA 7 con SAE.",
+      "dev": "Usar drag_classification; incluir alternativa click-selección para pantallas táctiles.",
+      "classification": {
+        "items": [
+          {
+            "text": "Síntesis de ideas con palabras propias",
+            "category": "Ficha de resumen"
+          },
+          {
+            "text": "Reescritura de una idea manteniendo el sentido original",
+            "category": "Paráfrasis"
+          },
+          {
+            "text": "Fragmento exacto entre comillas con página",
+            "category": "Cita textual"
+          },
+          {
+            "text": "Reflexión sobre cómo la fuente apoya tu proyecto",
+            "category": "Comentario o análisis"
+          },
+          {
+            "text": "Datos completos de autor, año, título y fuente",
+            "category": "Referencia"
+          }
+        ],
+        "categories": [
+          "Ficha de resumen",
+          "Paráfrasis",
+          "Cita textual",
+          "Comentario o análisis",
+          "Referencia"
+        ]
+      },
+      "original_component": "drag_classification"
+    },
+    {
+      "n": 12,
+      "id": "scene_12_ruta_investigacion",
+      "type": "Reto de decisión integrador",
+      "component": "decision_challenge",
+      "title": "Construye la ruta de investigación de tu proyecto",
+      "intention": "Integrar mercado, espectador, diseño, búsqueda, fuentes y organización en una ruta aplicable al proyecto creativo.",
+      "text": "Vas a desarrollar una experiencia interactiva para jóvenes universitarios. Necesitas decidir cómo investigarla antes de producirla.",
+      "instruction": "Selecciona la decisión que permite construir una propuesta creativa fundamentada.",
+      "visual": "Ruta visual de cuatro pasos: contexto, audiencia, fuentes y organización.",
+      "placeholder": "assets/icons/t01_ruta_investigacion.svg",
+      "interaction": "Reto de decisión con retroalimentación por opción.",
+      "button": "Revisar respuesta / Siguiente",
+      "feedback": "Correcto (B): “Esta ruta conecta creatividad con investigación: observas el contexto, entiendes al espectador, eliges fuentes confiables y organizas la evidencia”.\nIncorrecto (A/C): “La intuición puede iniciar una idea, pero necesitas investigación para reducir incertidumbre y tomar decisiones informadas”.",
+      "progress": "Bloquear avance hasta seleccionar la opción B.",
+      "animation": "Resaltar la opción correcta y activar los cuatro pasos de la ruta.",
+      "design": "Presentar como reto profesional, no como pregunta escolar. Usar alto contraste y ruta con acento cian.",
+      "dev": "Usar decision_challenge. Registrar completitud al contestar correctamente.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Producir de inmediato tomando como referencia lo que está de moda en redes."
+        },
+        {
+          "key": "B",
+          "text": "Analizar mercado y audiencia, revisar plataformas, fundamentar decisiones con fuentes confiables y organizar la información en fichas."
+        },
+        {
+          "key": "C",
+          "text": "Elegir una plataforma por intuición y buscar fuentes solo al final para justificar la idea."
+        }
+      ],
+      "correct": "B",
+      "original_component": "decision_challenge"
+    },
+    {
+      "n": 13,
+      "id": "scene_13_cierre",
+      "type": "Cierre con síntesis",
+      "component": "closing_screen",
+      "title": "De la idea a la propuesta fundamentada",
+      "intention": "Consolidar el aprendizaje y preparar la transición hacia la organización y análisis de información en temas posteriores.",
+      "text": "Investigar te ayuda a pasar de una idea creativa aislada a una propuesta conectada con audiencia, contexto, fuentes confiables y decisiones de diseño.",
+      "instruction": "Selecciona “Finalizar tema” para registrar tu avance.",
+      "visual": "Pantalla negra con logotipo SAE, tres claves de cierre y acentos circulares.",
+      "placeholder": "assets/img/t01_cierre.webp",
+      "interaction": "Botón “Finalizar tema”.",
+      "button": "Finalizar tema",
+      "feedback": "No aplica; cierre motivacional.",
+      "progress": "Al seleccionar “Finalizar tema”, registrar completitud SCORM y retornar al curso o ruta correspondiente en el LMS SAE.",
+      "animation": "Aparición progresiva de tres claves y cierre con botón activo.",
+      "design": "Mantener fondo negro y composición limpia. Incluir mensaje final breve y profesional.",
+      "dev": "Ejecutar comunicación de completitud SCORM. URL de retorno pendiente de confirmación.",
+      "cards": [
+        {
+          "title": "Contexto",
+          "body": "mercado, plataformas, espectadores e industria."
+        },
+        {
+          "title": "Fundamento",
+          "body": "fuentes académicas, criterios de confiabilidad y búsqueda estratégica."
+        },
+        {
+          "title": "Registro",
+          "body": "fichas, citas, referencias y organización de información."
+        }
+      ],
+      "original_component": "closing_screen"
+    }
+  ]
+}

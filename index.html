@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tema 1. Mercado, espectadores e investigación académica en industrias creativas · SAE</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Índice del tema">
+      <div class="logoBox">
+        <img src="assets/img/sae_logo.png" alt="SAE México">
+        <div class="brandText"><strong>SAE México</strong><span>SCORM · Investigación aplicada</span></div>
+      </div>
+      <div class="progressWrap">
+        <div class="progressMeta"><span>Progreso</span><strong id="progressText">0/0</strong></div>
+        <div class="progressBar"><div class="progressFill" id="progressFill"></div></div>
+      </div>
+      <nav class="navList" id="navList"></nav>
+      <div class="sideFoot" id="sideFoot"></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="crumb"><strong id="courseTitle"></strong><br><span id="moduleTitle"></span><br><span id="themeTitle"></span></div>
+        <div class="pill"><span id="versionPill"></span> · <span id="sceneCounter">Escena</span></div>
+      </header>
+      <section class="stage" id="stage" aria-live="polite"></section>
+      <footer class="actions">
+        <button class="btn secondary" id="prevBtn" onclick="prev()">Anterior</button>
+        <button class="btn primary" id="nextBtn" onclick="next()">Siguiente</button>
+      </footer>
+    </main>
+  </div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modalBox">
+      <h2 id="modalTitle">Título</h2>
+      <p id="modalBody">Texto</p>
+      <button class="btn primary" onclick="hideModal()">Entendido</button>
+    </div>
+  </div>
+  <script src="assets/js/scorm.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

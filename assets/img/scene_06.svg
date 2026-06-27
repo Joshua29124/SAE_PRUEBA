@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Placeholder visual de Actores de la industria creativa">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#00B5E2" stop-opacity="0.35"/>
+      <stop offset="0.45" stop-color="#111820" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g)"/>
+  <g opacity="0.28">
+    <circle cx="990" cy="120" r="56" fill="#00B5E2"/>
+    <circle cx="1065" cy="180" r="42" fill="#347DBD"/>
+    <circle cx="1120" cy="250" r="34" fill="#F7B731"/>
+    <circle cx="1040" cy="315" r="28" fill="#F05A28"/>
+    <circle cx="970" cy="365" r="22" fill="#E94B5B"/>
+  </g>
+  <g transform="translate(90 100)">
+    <rect x="0" y="0" width="760" height="420" rx="34" fill="#121821" stroke="#00B5E2" stroke-width="3" opacity="0.92"/>
+    <rect x="38" y="52" width="86" height="10" rx="5" fill="#00B5E2"/>
+    <text x="38" y="135" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="44" fill="#FFFFFF">Escena 06</text>
+    <foreignObject x="38" y="160" width="670" height="130">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:700;line-height:1.1;color:#fff;">Actores de la industria creativa</div>
+    </foreignObject>
+    <text x="38" y="340" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#B7C1CC">Componente: interactive_nodes</text>
+  </g>
+  <g transform="translate(898 520)" filter="url(#glow)">
+    <circle cx="0" cy="0" r="16" fill="#00B5E2"/><circle cx="42" cy="0" r="16" fill="#347DBD"/><circle cx="84" cy="0" r="16" fill="#F7B731"/><circle cx="126" cy="0" r="16" fill="#F05A28"/><circle cx="168" cy="0" r="16" fill="#E94B5B"/>
+  </g>
+</svg>
